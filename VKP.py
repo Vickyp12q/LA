@@ -8,7 +8,7 @@ import os
 from keep_alive import keep_alive
 keep_alive()
 # insert your Telegram bot token here
-bot = telebot.TeleBot('7370723781:AAGA04O_M8hl3sEKaUaAR9pp0HkLs1thlKw')
+bot = telebot.TeleBot('7925081549:AAFbOatPlgt2mZhqLCTnNoYumE0ZlK6reHw')
 
 # Admin user IDs
 admin_id = ["6127576279"]
@@ -451,5 +451,6 @@ while True:
         bot.polling(none_stop=True)
     except Exception as e:
         print(e)
+
 
 
